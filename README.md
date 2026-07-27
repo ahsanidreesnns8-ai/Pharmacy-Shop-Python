@@ -290,10 +290,6 @@ Cybersecurity Student at **UET Lahore**
 
 - ☕ Java
 - 🐍 Python
-- 💻 C++
-- 🌐 HTML5
-- 🎨 CSS3
-- ⚡ JavaScript
 - 🗄 MySQL
 - 🧩 Object-Oriented Programming (OOP)
 - 🔐 Cybersecurity Fundamentals
